@@ -24,4 +24,4 @@ log_Endurance
 log_consumption
 log_QB
 log_ED
-logMASPS
+phi
